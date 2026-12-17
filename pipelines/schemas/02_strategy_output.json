@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "StrategyOutputSchema",
+  "type": "object",
+  "required": ["content_pillar", "funnel_stage", "primary_goal", "platform_priorities"],
+  "properties": {
+    "content_pillar": {"type": "string"},
+    "funnel_stage": {"type": "string", "enum": ["TOFU_AWARENESS", "MOFU_AUTHORITY", "BOFU_CONVERSION"]},
+    "primary_goal": {"type": "string", "enum": ["SAVES", "SHARES", "COMMENTS_LEADS", "PROFILE_VISITS"]},
+    "recommended_slide_count": {"type": "integer", "minimum": 7, "maximum": 11},
+    "platform_priorities": {
+      "type": "object",
+      "properties": {
+        "instagram": {"type": "string"},
+        "linkedin": {"type": "string"}
+      }
+    }
+  }
+}

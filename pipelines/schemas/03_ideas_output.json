@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IdeasOutputSchema",
+  "type": "object",
+  "required": ["core_concept", "selected_angle", "hooks_pool"],
+  "properties": {
+    "core_concept": {"type": "string"},
+    "selected_angle": {
+      "type": "object",
+      "required": ["angle_type", "premise"],
+      "properties": {
+        "angle_type": {"type": "string", "enum": ["CONTRARIAN", "PAIN_POINT", "ASPIRATIONAL", "DECONSTRUCTION"]},
+        "premise": {"type": "string"}
+      }
+    },
+    "calendar_angles_summary": {
+      "type": "object",
+      "properties": {
+        "total_angles": {"type": "integer"},
+        "formula": {"type": "string"},
+        "sample_angle": {"type": "object"}
+      }
+    },
+    "calendar_matrix": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["pain", "spin", "headline", "verbatim_quote"],
+        "properties": {
+          "pain": {"type": "string"},
+          "spin": {"type": "string"},
+          "headline": {"type": "string"},
+          "verbatim_quote": {"type": "string"}
+        }
+      }
+    },
+    "hooks_pool": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["headline", "subheadline", "hook_formula"],
+        "properties": {
+          "headline": {"type": "string"},
+          "subheadline": {"type": "string"},
+          "hook_formula": {"type": "string"}
+        }
+      }
+    }
+  }
+}

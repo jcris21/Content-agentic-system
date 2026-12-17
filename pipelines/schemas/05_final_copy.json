@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FinalCopySchema",
+  "type": "object",
+  "required": ["slides_copy", "instagram_caption", "linkedin_caption"],
+  "properties": {
+    "slides_copy": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slide_index", "headline", "body_text", "footer_micro_cta"],
+        "properties": {
+          "slide_index": {"type": "integer"},
+          "top_badge": {"type": "string"},
+          "headline": {"type": "string"},
+          "subheadline": {"type": "string"},
+          "body_text": {"type": "string"},
+          "footer_micro_cta": {"type": "string"}
+        }
+      }
+    },
+    "instagram_caption": {
+      "type": "object",
+      "required": ["hook", "body", "cta_keyword", "hashtags"],
+      "properties": {
+        "hook": {"type": "string"},
+        "body": {"type": "string"},
+        "cta_keyword": {"type": "string"},
+        "hashtags": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "linkedin_caption": {
+      "type": "object",
+      "required": ["headline", "article_body", "discussion_prompt", "hashtags"],
+      "properties": {
+        "headline": {"type": "string"},
+        "article_body": {"type": "string"},
+        "discussion_prompt": {"type": "string"},
+        "hashtags": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "nanobana-visual-engine": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@nanobana/mcp-server@latest"
+      ],
+      "env": {
+        "NANOBANA_API_KEY": "${NANOBANA_API_KEY}",
+        "DEFAULT_ASPECT_RATIO": "4:5",
+        "DEFAULT_OUTPUT_QUALITY": "ultra_hd_4k",
+        "STYLES_PRESET": "dark_mode_editorial_tech"
+      },
+      "tools_exposed": [
+        {
+          "name": "generate_slide_art",
+          "description": "Generates a cohesive, high-resolution slide image based on descriptive natural-language prompt, style tokens, and layout safe-zones.",
+          "parameters": {
+            "prompt": "string (mandatory descriptive visual prompt)",
+            "aspect_ratio": "4:5 | 1:1",
+            "slide_index": "integer (1 to 11)",
+            "safe_zone_for_text": "top_half | bottom_half | left_side | right_side",
+            "style_seed": "integer or string to maintain visual continuity across the carousel"
+          }
+        },
+        {
+          "name": "apply_carousel_theme",
+          "description": "Sets the master visual palette, lighting conditions, and camera angle for the whole carousel run.",
+          "parameters": {
+            "palette": "array of hex colors",
+            "aesthetic_style": "string",
+            "typography_overlay_safe": "boolean"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BrandContextSchema",
+  "type": "object",
+  "required": ["brand", "icp"],
+  "properties": {
+    "brand": {
+      "type": "object",
+      "required": ["name", "archetype", "tone_and_voice"],
+      "properties": {
+        "name": {"type": "string"},
+        "tagline": {"type": "string"},
+        "archetype": {"type": "string"},
+        "tone_and_voice": {
+          "type": "object",
+          "properties": {
+            "personality": {"type": "array", "items": {"type": "string"}},
+            "writing_style": {"type": "string"},
+            "taboo_words": {"type": "array", "items": {"type": "string"}},
+            "signature_phrases": {"type": "array", "items": {"type": "string"}}
+          }
+        }
+      }
+    },
+    "icp": {
+      "type": "object",
+      "required": ["target_role", "psychographics"],
+      "properties": {
+        "target_role": {"type": "string"},
+        "psychographics": {
+          "type": "object",
+          "properties": {
+            "core_desires": {"type": "array", "items": {"type": "string"}},
+            "primary_pain_points": {"type": "array", "items": {"type": "string"}},
+            "common_objections": {"type": "array", "items": {"type": "string"}},
+            "trigger_vocabulary": {"type": "array", "items": {"type": "string"}}
+          }
+        }
+      }
+    }
+  }
+}

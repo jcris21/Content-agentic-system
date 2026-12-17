@@ -1,0 +1,48 @@
+{
+  "_brand": "CreaNovas",
+  "_note": "Comportamiento del layout planner para CreaNovas. Leído por engine/planner.py.",
+
+  "allowed_layouts": ["*"],
+
+  "features": {
+    "ghost_numeral":   false,
+    "highlight_bar":   true,
+    "numbered_cards":  true,
+    "radius":          16,
+    "_note": "radius=16 activa esquinas redondeadas en todos los contenedores. RUVN usa 0 (brutal)."
+  },
+
+  "alignment": "left",
+
+  "voice_fallbacks": {
+    "accent": "body",
+    "_note": "Agbalumo no tiene variante italic formal. El remate usa body con color accent en vez de style italic."
+  },
+
+  "color_arcs": {
+    "editorial": {
+      "thesis":  "red",
+      "insight": "purple",
+      "default": "light",
+      "_note": "Arco estándar: portada/tesis en rojo, insight en púrpura, todo lo demás en blanco."
+    },
+    "action": {
+      "reveal":  "red",
+      "summary": "light",
+      "default": "light",
+      "_note": "Arco para contenido de paso a paso / how-to."
+    }
+  },
+
+  "max_red_surfaces":    2,
+  "max_purple_surfaces": 2,
+  "_note_surfaces": "Blanco es la superficie base de CreaNovas (marca light). Rojo y púrpura son momentos de impacto, máx. 2 cada uno por carrusel.",
+
+  "no_rules": [
+    "no_generic_stock_images",
+    "max_2_accent_colors_per_slide",
+    "min_40pct_negative_space",
+    "no_decorative_or_script_fonts",
+    "max_3_ideas_or_40_words_per_slide"
+  ]
+}

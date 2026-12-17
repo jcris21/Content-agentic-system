@@ -1,0 +1,71 @@
+{
+  "brand": {
+    "name": "Nexus Mind",
+    "tagline": "Sistemas de IA y Automatización para Creadores y Empresas B2B",
+    "archetype": "El Mago & El Sabio (The Magician & The Sage)",
+    "tone_and_voice": {
+      "personality": ["Directo", "Estratégico", "Pragmático", "Provocador pero elegante"],
+      "writing_style": "Conciso, sin jerga corporativa vacía, orientado a resultados concretos y primeros principios.",
+      "taboo_words": ["Revolucionario", "Disruptivo", "Cambiador de juego", "Mágico", "En conclusión"],
+      "signature_phrases": [
+        "El problema no es la herramienta, es el sistema.",
+        "Menos volumen, más densidad de valor.",
+        "Esto no es teoría, es apalancamiento puro."
+      ]
+    },
+    "visual_identity": {
+      "primary_palette": {
+        "background": "#0D0F12",
+        "surface": "#1A1D24",
+        "text_primary": "#F4F6F8",
+        "text_secondary": "#9CA3AF",
+        "accent": "#00F5A0",
+        "accent_secondary": "#7928CA"
+      },
+      "typography": {
+        "headline_font": "Plus Jakarta Sans / Syne (Bold/Black)",
+        "body_font": "Inter / Satoshi (Regular/Medium)"
+      },
+      "visual_style_keywords": [
+        "Dark mode editorial",
+        "Minimalist brutalism",
+        "Clean neon accents",
+        "3D clay or frosted glass metaphors",
+        "High-contrast negative space"
+      ]
+    }
+  },
+  "icp": {
+    "target_role": "Founders, Creadores B2B, Consultores de Alta Gama y Growth Tech Leads",
+    "demographics": {
+      "age_range": "27-45",
+      "platforms_active": ["LinkedIn", "Instagram", "X", "YouTube"]
+    },
+    "psychographics": {
+      "core_desires": [
+        "Automatizar operaciones sin perder calidad ni personalización",
+        "Generar inbound leads de alto ticket en LinkedIn e Instagram",
+        "Construir autoridad indiscutible en su nicho mediante contenido estructurado"
+      ],
+      "primary_pain_points": [
+        "Pasan horas creando carruseles genéricos que nadie comparte ni guarda",
+        "Fatiga por crear contenido diario sin un sistema repetible",
+        "Dificultad para convertir conceptos técnicos complejos en gráficos claros y atractivos"
+      ],
+      "common_objections": [
+        "La IA genera contenido superficial y robótico",
+        "No tengo tiempo para diseñar 10 diapositivas a mano cada día",
+        "Mis clientes no están en Instagram, solo en LinkedIn (falsa creencia)"
+      ],
+      "trigger_vocabulary": [
+        "Apalancamiento",
+        "Sistemas agénticos",
+        "Lead magnet",
+        "Retención",
+        "Fricción",
+        "Conversión",
+        "Densidad de valor"
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VisualPromptsSchema",
+  "type": "object",
+  "required": ["art_direction_theme", "aspect_ratio", "slides_visual_spec"],
+  "properties": {
+    "art_direction_theme": {"type": "string"},
+    "aspect_ratio": {"type": "string", "enum": ["4:5", "1:1"]},
+    "master_palette": {
+      "type": "object",
+      "properties": {
+        "background": {"type": "string"},
+        "surface": {"type": "string"},
+        "accent": {"type": "string"}
+      }
+    },
+    "slides_visual_spec": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slide_index", "nanobana_prompt", "safe_zone_layout"],
+        "properties": {
+          "slide_index": {"type": "integer"},
+          "visual_metaphor_name": {"type": "string"},
+          "nanobana_prompt": {"type": "string"},
+          "safe_zone_layout": {"type": "string", "enum": ["TOP_EMPTY", "BOTTOM_EMPTY", "LEFT_EMPTY", "RIGHT_EMPTY", "CENTER_FOCAL"]},
+          "style_continuity_seed": {"type": "string"}
+        }
+      }
+    }
+  }
+}

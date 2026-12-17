@@ -1,0 +1,47 @@
+{
+  "engine": {
+    "version": "1.0.0",
+    "name": "Multi-Platform Carousel Content Engine",
+    "supported_platforms": ["Instagram", "LinkedIn"],
+    "slide_constraints": {
+      "min_slides": 7,
+      "max_slides": 11,
+      "recommended_default": 9,
+      "max_words_per_slide": 35,
+      "headline_char_limit": 55
+    },
+    "formats": {
+      "instagram": {
+        "aspect_ratio": "4:5",
+        "dimensions": "1080x1350",
+        "export_format": "JPG/PNG",
+        "caption_limit_chars": 2200,
+        "hashtag_limit": 5
+      },
+      "linkedin": {
+        "aspect_ratio": "4:5_or_1:1",
+        "dimensions": "1080x1350",
+        "export_format": "PDF",
+        "caption_limit_chars": 3000,
+        "hashtag_limit": 3
+      }
+    },
+    "narrative_framework": {
+      "structure": [
+        {"position": 1, "role": "SCROLL_STOPPER", "required": true},
+        {"position": 2, "role": "ICP_TENSION", "required": true},
+        {"position": "3 to N-2", "role": "INSIGHT_AND_SOLUTION", "required": true},
+        {"position": "N-1", "role": "ACTIONABLE_TAKEAWAY", "required": true},
+        {"position": "N", "role": "CTA", "required": true}
+      ]
+    },
+    "mcp_visual_integration": {
+      "provider": "nanobana",
+      "server_type": "mcp",
+      "model_target": "nano-banana-pro",
+      "enabled": true,
+      "consistent_styling": true,
+      "render_mode": "prompt_specs_and_grounding"
+    }
+  }
+}

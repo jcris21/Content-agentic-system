@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# API keys / secrets — never commit
+config/kie_api_key.txt
+*.env

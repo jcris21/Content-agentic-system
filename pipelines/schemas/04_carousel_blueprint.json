@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CarouselBlueprintSchema",
+  "type": "object",
+  "required": ["archetype", "total_slides", "slides"],
+  "properties": {
+    "archetype": {
+      "type": "string",
+      "enum": [
+        "01_positive_vs_negative",
+        "02_visual_metaphor",
+        "03_comic_vignette",
+        "04_step_by_step",
+        "05_action_consequence",
+        "06_knowledge_collector",
+        "07_framework",
+        "08_before_after",
+        "09_myth_vs_truth"
+      ]
+    },
+    "total_slides": {
+      "type": "integer",
+      "minimum": 7,
+      "maximum": 11
+    },
+    "slides": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 11,
+      "items": {
+        "type": "object",
+        "required": ["slide_index", "narrative_role", "core_message", "visual_concept"],
+        "properties": {
+          "slide_index": {"type": "integer"},
+          "narrative_role": {
+            "type": "string",
+            "enum": ["SCROLL_STOPPER", "ICP_TENSION", "INSIGHT_SOLUTION", "ACTIONABLE_TAKEAWAY", "CTA"]
+          },
+          "core_message": {"type": "string"},
+          "visual_concept": {"type": "string"},
+          "transition_hook": {"type": "string"}
+        }
+      }
+    }
+  }
+}

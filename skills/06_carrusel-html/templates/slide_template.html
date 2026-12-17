@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1080, initial-scale=1.0">
+    <title>{slide_title}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 1080px;
+            height: 1350px;
+            overflow: hidden;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .slide {
+            width: 1080px;
+            height: 1350px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Safe area: 8% left/right, 7% top/bottom */
+        .slide-content {
+            position: absolute;
+            top: 7%;
+            left: 8%;
+            right: 8%;
+            bottom: 7%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* Fondo alternado */
+        .slide-light {
+            background-color: #ffffff;
+            color: #0b0d0f;
+        }
+
+        .slide-dark {
+            background-color: #0b0d0f;
+            color: #ffffff;
+        }
+
+        /* Portada */
+        .slide-cover {
+            background-color: #ffffff;
+        }
+
+        /* Cierre */
+        .slide-closing {
+            background-color: #0b0d0f;
+            color: #ffffff;
+        }
+
+        /* Tipografía fija para canvas 1080x1350 */
+        .headline {
+            font-family: 'Syne', sans-serif;
+            font-weight: 800;
+            font-size: 56px;
+            line-height: 1.15;
+            text-transform: uppercase;
+            text-align: center;
+            margin-bottom: 32px;
+            max-width: 100%;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .headline-accent {
+            color: #f21919;
+        }
+
+        .subheadline {
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 26px;
+            line-height: 1.4;
+            text-align: center;
+            color: #919293;
+            margin-bottom: 48px;
+            max-width: 100%;
+            word-wrap: break-word;
+        }
+
+        .body-text {
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+            font-size: 22px;
+            line-height: 1.5;
+            text-align: center;
+            max-width: 100%;
+            word-wrap: break-word;
+        }
+
+        /* Badge */
+        .badge {
+            display: inline-block;
+            padding: 10px 28px;
+            background-color: #8a08ab;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 20px;
+            border-radius: 999px;
+            margin-bottom: 32px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            max-width: 100%;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        /* CTA */
+        .cta-button {
+            display: inline-block;
+            padding: 20px 56px;
+            background-color: #f21919;
+            color: #ffffff;
+            font-family: 'Syne', sans-serif;
+            font-weight: 700;
+            font-size: 26px;
+            border-radius: 12px;
+            text-transform: uppercase;
+            margin-top: 48px;
+            max-width: 100%;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        /* Footer */
+        .footer {
+            position: absolute;
+            bottom: 7%;
+            left: 8%;
+            right: 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            color: #919293;
+        }
+
+        /* Tarjeta */
+        .card {
+            background-color: #8a08ab;
+            border-radius: 16px;
+            padding: 40px;
+            max-width: 100%;
+            margin: 16px 0;
+            box-sizing: border-box;
+        }
+
+        .card-text {
+            color: #ffffff;
+            font-size: 22px;
+            line-height: 1.5;
+            text-align: center;
+            word-wrap: break-word;
+        }
+
+        /* Espacio para imagen en portada */
+        .image-placeholder {
+            width: 100%;
+            max-height: 500px;
+            margin-top: 48px;
+            border: 3px dashed #dddddd;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #919293;
+            font-size: 20px;
+            box-sizing: border-box;
+        }
+
+        /* Navegación */
+        .nav-hint {
+            position: absolute;
+            bottom: 3%;
+            right: 8%;
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            color: #919293;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide {slide_class}">
+        <div class="slide-content">
+            {badge}
+            <h1 class="headline {headline_class}">{headline}</h1>
+            {subheadline}
+            {body_content}
+            {cta}
+        </div>
+        {footer}
+        {nav_hint}
+    </div>
+</body>
+</html>
